@@ -257,7 +257,7 @@
   max-width: 100%;
 }
 
-.completed-checkpoint-node {
+.oppia-lesson-info-card .completed-checkpoint-node {
   background-color: #00645c;
   border-radius: 50%;
   color: #fff;
@@ -274,7 +274,7 @@
   cursor: pointer;
 }
 
-.in-progress-checkpoint-node {
+.oppia-lesson-info-card .in-progress-checkpoint-node {
   align-items: flex-start;
   background-color: #fff;
   border: 3.5px solid #00645c;
@@ -289,7 +289,7 @@
   z-index: 0;
 }
 
-.incomplete-checkpoint-node {
+.oppia-lesson-info-card .incomplete-checkpoint-node {
   align-items: flex-end;
   background-color: #fff;
   border: 3.5px solid #bbb;
