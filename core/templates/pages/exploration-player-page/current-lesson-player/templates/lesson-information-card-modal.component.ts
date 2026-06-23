@@ -51,8 +51,6 @@ const CHECKPOINT_STATUS_COMPLETED = 'completed';
 const CHECKPOINT_STATUS_IN_PROGRESS = 'in-progress';
 const EXPLORATION_STATUS_PRIVATE = 'private';
 
-import './lesson-information-card-modal.component.css';
-
 @Component({
   selector: 'oppia-lesson-information-card-modal',
   templateUrl: './lesson-information-card-modal.component.html',
